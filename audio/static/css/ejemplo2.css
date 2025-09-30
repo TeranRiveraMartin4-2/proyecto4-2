@@ -1,0 +1,56 @@
+:root {
+--gap: 12px;
+--maxw: 920px;
+--fs: clamp(14px, 2.3vw, 18px);
+}
+
+
+
+body {
+margin: 0;
+padding: 1rem;
+font-family: Arial, Helvetica, sans-serif;
+line-height: 1.5;
+text-align: center;
+background: #f9f9f9;
+font-size: var(--fs); ;
+}
+
+h1 {
+margin: 0 0 1rem;
+font-size: clamp(20px, 5vw, 28px);
+
+}
+
+audio {
+width: 100%;
+max-width: var(--maxw);
+margin: 0 auto;
+display: block;
+
+}
+
+@media (max-width: 480px){
+
+#btnPlay{
+    font-size: 1em;
+}
+
+#sliderVolume{
+   max-width: 100px;
+
+}
+}
+
+
+@media (max-width: 480px){
+
+#btnPlay{
+    padding: .4rem .6rem;
+}
+
+#sliderVolume{
+   Flex-basis: 100px;
+
+}
+}
